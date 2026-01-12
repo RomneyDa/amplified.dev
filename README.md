@@ -1,12 +1,12 @@
-# amplified.dev
+# 🔊 amplified.dev
 
-Source for https://amplified.dev
+Source for https://amplified.dev 🌐
 
-## Development
+## 🛠️ Development
 
-Requires [Ruby](https://www.ruby-lang.org/en/documentation/installation/)
+Requires [Ruby](https://www.ruby-lang.org/en/documentation/installation/) 💎
 
 ```bash
-bundle install
-bundle exec jekyll serve
+bundle install 📦
+bundle exec jekyll serve 🚀
 ```
